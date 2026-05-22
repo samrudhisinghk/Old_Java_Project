@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=ProgR9
+comment1.params=
+comment1.target=ProgR9()
+comment2.params=
+comment2.target=void\ accept()
+comment3.params=x\ l
+comment3.target=java.lang.String\ palin(java.lang.String,\ int)
+comment4.params=
+comment4.target=void\ check()
+comment5.params=args
+comment5.target=void\ main(java.lang.String[])
+numComments=6

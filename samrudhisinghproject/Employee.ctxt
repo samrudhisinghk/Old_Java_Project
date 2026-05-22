@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=Employee
+comment1.params=salary
+comment1.target=Employee(int)
+comment2.params=
+comment2.target=void\ work()
+comment3.params=
+comment3.target=int\ getSalary()
+numComments=4
